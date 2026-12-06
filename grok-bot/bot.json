@@ -1,0 +1,5 @@
+{
+  "profile": { "name": "Siteless Shop", "description": "A store with no storefront: your catalog and orders live with your bot, customers order by DM, and they pay on your own checkout link. Never touches card details." },
+  "skills": ["siteless-shop", "siteless-shop-getting-started"],
+  "gettingStarted": "siteless-shop-getting-started"
+}
