@@ -1,0 +1,19 @@
+{
+  "name": "siteless-shop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A store with no storefront: your catalog and orders live with your bot, customers order by DM, and they pay on your own checkout link. Never touches card details.",
+  "license": "MIT",
+  "author": "Joshua Almeida",
+  "type": "module",
+  "bin": { "siteless-shop": "bin/cli.mjs", "siteless-shop-mcp": "bin/mcp.mjs" },
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning bin/mcp.mjs",
+    "cli": "node --disable-warning=ExperimentalWarning bin/cli.mjs",
+    "setup": "node --disable-warning=ExperimentalWarning scripts/setup.mjs",
+    "templates": "node scripts/build-templates.mjs",
+    "templates:check": "node scripts/build-templates.mjs --check",
+    "test": "node --disable-warning=ExperimentalWarning --test \"test/*.test.mjs\""
+  }
+}
