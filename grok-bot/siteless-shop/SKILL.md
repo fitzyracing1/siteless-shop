@@ -10,7 +10,7 @@ description: >-
 A store with no storefront. The catalog and orders live on this computer, customers order by DM or mention, and payment happens only on the owner's own checkout link (for example a Stripe Payment Link). The software never handles card data and never charges anyone.
 
 ## Where it lives
-- Checkout: `/workspace/siteless-shop` (clone it if missing: `git clone https://github.com/fitzyracing1/siteless-shop /workspace/siteless-shop`). Needs Node 22.13 or newer; no npm dependencies.
+- Checkout: `/workspace/siteless-shop` (clone it if missing: `git clone https://github.com/fitzyracing1/siteless-shop /workspace/siteless-shop`). Needs Node 22.13 or newer. One npm dependency: `@fitzyracing/siteless-core@0.1.0` (installed by `npm ci` or `npm run setup`).
 - Data: one local SQLite file, `~/.siteless/shop.db` (or `SITELESS_DATA_DIR`), with an append-only, hash-chained action log.
 - Run a command: `cd /workspace/siteless-shop && npm run --silent cli -- <command> --arg value`. Output is JSON. Array and object arguments take JSON, e.g. `--items '[{"sku":"TEE","qty":1}]'`.
 - If your host can add a local stdio MCP server, `npm run setup` prints the config; the tools are the same as the CLI commands. There is no website and no network port either way.

@@ -4,7 +4,7 @@
 // Link). This code never sees, asks for, or stores card data and never charges
 // anyone. "Paid" is recorded only when the owner confirms it from their
 // payment provider.
-import { logAction, plain, plainAll, getSetting, setSetting, str, num, bool, arr, obj, enumOf, queueDraft, owner, clip, containsCard, normHandle, getInbox, routeInbox } from '../vendor/siteless-core/index.mjs';
+import { logAction, plain, plainAll, getSetting, setSetting, str, num, bool, arr, obj, enumOf, queueDraft, owner, clip, containsCard, normHandle, getInbox, routeInbox } from '@fitzyracing/siteless-core';
 
 export const ORDER_STATES = ['awaiting_payment', 'paid', 'fulfilled', 'shipped', 'delivered', 'cancelled'];
 const NEXT = {
